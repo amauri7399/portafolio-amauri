@@ -3,28 +3,28 @@
 export const experience = [
   {
     company: 't2ó Digital Agency',
-    period: { en: '2024 — Present', es: '2024 — Presente' },
+    period: { en: 'Jun 2024 — Present', es: 'Jun 2024 — Presente' },
     role: {
       en: 'UX/UI Designer & Front-End Developer',
       es: 'Diseñador UX/UI y Desarrollador Front-End'
     },
     badge: { label: { en: '⟳ Concurrent', es: '⟳ Simultáneo' }, kind: 'accent' },
     description: {
-      en: 'Designing and shipping front-end for financial products, orchestrating AI agents (Claude Code) to accelerate delivery across multiple white-label brands.',
-      es: 'Diseñando y desarrollando front-end para productos financieros, orquestando agentes de IA (Claude Code) para acelerar la entrega en múltiples marcas white-label.'
+      en: 'Remote work leading front-end design and development in parallel for multiple client projects, using AI as a core part of the workflow — including Claude Code for component generation and API/CMS integrations, and Claude Design + Figma Make for rapid redesign iteration. Delivered brands: Mitsubishi, Stellantis, Scribe, KFC, and Kiosko, plus a financial institution (quoter, calculator, campaign landing page, and rewards portal, with white-label variants).',
+      es: 'Trabajo remoto liderando diseño y desarrollo front-end en paralelo para múltiples proyectos de cliente, usando IA como parte central del workflow — incluyendo Claude Code para generación de componentes e integraciones API/CMS, y Claude Design + Figma Make para iteración rápida de rediseños. Marcas entregadas: Mitsubishi, Stellantis, Scribe, KFC y Kiosko, además de una institución financiera (cotizador, calculadora, landing de campaña y portal de premios, con variantes white-label para dos entidades del mismo grupo).'
     }
   },
   {
     company: 'Xpertme',
-    period: { en: '2024 — Present', es: '2024 — Presente' },
+    period: { en: 'Mar 2023 — May 2026', es: 'Mar 2023 — May 2026' },
     role: {
       en: 'UX/UI Designer & Front-End Developer',
       es: 'Diseñador UX/UI y Desarrollador Front-End'
     },
     badge: { label: { en: '⟳ Concurrent', es: '⟳ Simultáneo' }, kind: 'accent' },
     description: {
-      en: 'Returned to lead design system work and front-end implementation for the e-learning platform.',
-      es: 'Regresé para liderar el design system y la implementación front-end de la plataforma de e-learning.'
+      en: 'E-learning platform (LMS): management of data dashboards and views for student and course analytics. Led the migration and redesign of the main dashboard, updating legacy components and refactoring CSS to Tailwind. Direct coordination with CodeIgniter 4 backend.',
+      es: 'Plataforma de e-learning (LMS): gestión de dashboards de datos y vistas para analítica de estudiantes y cursos. Lideré la migración y rediseño del dashboard principal, actualizando componentes legacy y refactorizando CSS hacia Tailwind. Coordinación directa con backend en CodeIgniter 4.'
     }
   },
   {
@@ -36,31 +36,21 @@ export const experience = [
       kind: 'green'
     },
     description: {
-      en: 'Owned end-to-end UX/UI for a SMB appointment management mobile app, from research to a shipped, well-rated product.',
-      es: 'Lideré el UX/UI de punta a punta de una app móvil de gestión de citas para PyMEs, desde la investigación hasta un producto lanzado y bien calificado.'
+      en: 'End-to-end UX/UI design for a SMB appointment management app, available on Play Store and App Store. Complete process: research, flows, component system, wireframes, high-fidelity prototypes, and usability testing. Launched with 4.7 stars and 500+ downloads.',
+      es: 'Diseño UX/UI end-to-end para app de gestión de citas para PyMEs, disponible en Play Store y App Store. Proceso completo: research, flujos, sistema de componentes, wireframes, prototipos de alta fidelidad y testing de usabilidad. Lanzó con 4.7 estrellas y más de 500 descargas.'
     }
   },
   {
     company: 'NC Tech',
-    period: { en: '2019 — 2023', es: '2019 — 2023' },
+    period: { en: 'Mar 2019 — Feb 2023', es: 'Mar 2019 — Feb 2023' },
     role: { en: 'UX/UI Designer', es: 'Diseñador UX/UI' },
     badge: {
-      label: { en: 'Consultant from 2023', es: 'Consultor desde 2023' },
+      label: { en: 'Consultant', es: 'Consultor' },
       kind: 'muted'
     },
     description: {
-      en: 'Designed interfaces across multiple client projects; transitioned to a consulting role in the final year.',
-      es: 'Diseñé interfaces en múltiples proyectos de clientes; pasé a un rol de consultoría en el último año.'
-    }
-  },
-  {
-    company: 'Xpertme',
-    period: { en: '2019 — Apr 2022', es: '2019 — Abr 2022' },
-    role: { en: 'UX/UI Designer', es: 'Diseñador UX/UI' },
-    badge: { label: { en: 'First stage', es: 'Primera etapa' }, kind: 'muted' },
-    description: {
-      en: 'First stage at the e-learning platform, building the foundations of the product UI.',
-      es: 'Primera etapa en la plataforma de e-learning, construyendo las bases de la UI del producto.'
+      en: 'Interface design for digital platforms and products. Definition of flows, wireframes, prototypes, and design systems. Direct collaboration with development teams.',
+      es: 'Diseño de interfaces para plataformas y productos digitales. Definición de flujos, wireframes, prototipos y sistemas de diseño. Colaboración directa con equipos de desarrollo.'
     }
   }
 ];

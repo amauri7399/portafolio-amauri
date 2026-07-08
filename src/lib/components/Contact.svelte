@@ -5,10 +5,13 @@
 
   const channels = [
     { icon: 'mail', label: 'Email', value: 'amauri7399@gmail.com', href: 'mailto:amauri7399@gmail.com' },
-    { icon: 'whatsapp', label: 'WhatsApp', value: '+52 55 7900 2713', href: 'https://wa.me/525579002713' },
+    { icon: 'whatsapp', label: 'WhatsApp', value: '+52 222 0806340', href: 'https://wa.me/522220806340' },
     { icon: 'linkedin', label: 'LinkedIn', value: 'Amauri Rodriguez Santos', href: 'https://www.linkedin.com/in/amauri-rodriguez-santos' },
     { icon: 'behance', label: 'Behance', value: 'amauri73997d1d', href: 'https://www.behance.net/amauri73997d1d' }
   ];
+
+  import cvEnUrl from '../../assets/cv/Amauri_CV_2026_EN.pdf?url';
+  import cvEsUrl from '../../assets/cv/Amauri_CV_2026.pdf?url';
 </script>
 
 <section id="contact" class="section section-alt">
@@ -34,10 +37,10 @@
       </div>
 
       <div class="cv-buttons">
-        <a class="btn btn-primary" href="./cv/Amauri-Rodriguez-EN.pdf" download>
+        <a class="btn btn-primary" href={cvEnUrl} download="Amauri_CV_2026_EN.pdf">
           <Icon name="download" size={18} stroke="var(--bg)" /> {app.t.contact.cvEn}
         </a>
-        <a class="btn btn-ghost" href="./cv/Amauri-Rodriguez-ES.pdf" download>
+        <a class="btn btn-ghost" href={cvEsUrl} download="Amauri_CV_2026.pdf">
           <Icon name="download" size={18} stroke="var(--text)" /> {app.t.contact.cvEs}
         </a>
       </div>
