@@ -17,8 +17,23 @@
       {#each aiTools as tool, i}
         <div class="ai-card glass-card reveal" use:reveal style="transition-delay: {i * 60}ms">
           <div class="ai-icon"><Icon name="cpu" size={18} stroke="var(--accent2)" /></div>
-          <div>
-            <h3 class="ai-name">{tool.name}</h3>
+          <div class="ai-content">
+            <div class="ai-header">
+              <h3 class="ai-name">{tool.name}</h3>
+              {#if tool.certification}
+                <a 
+                  href={tool.certification.url} 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  class="cert-badge"
+                  title={app.lang === 'es' ? 'Ver Certificación Oficial' : 'View Official Certification'}
+                >
+                  <Icon name="award" size={12} stroke="var(--green)" />
+                  <span>{tool.certification.label[app.lang]}</span>
+                  <Icon name="arrowUpRight" size={10} stroke="var(--muted)" />
+                </a>
+              {/if}
+            </div>
             <p class="ai-desc">{tool.description[app.lang]}</p>
           </div>
         </div>
@@ -60,10 +75,39 @@
     background: rgba(167, 139, 250, 0.08);
     border: 1px solid rgba(167, 139, 250, 0.2);
   }
+  .ai-content {
+    flex-grow: 1;
+  }
+  .ai-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.25rem;
+  }
+  .cert-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    background: rgba(52, 211, 153, 0.08);
+    border: 1px solid rgba(52, 211, 153, 0.2);
+    color: var(--green);
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.15rem 0.45rem;
+    border-radius: 9999px;
+    text-decoration: none;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    white-space: nowrap;
+  }
+  .cert-badge:hover {
+    background: rgba(52, 211, 153, 0.15);
+    border-color: rgba(52, 211, 153, 0.4);
+    transform: translateY(-1px);
+  }
   .ai-name {
     font-size: 1rem;
     font-weight: 700;
-    margin-bottom: 0.25rem;
   }
   .ai-desc {
     color: var(--muted);

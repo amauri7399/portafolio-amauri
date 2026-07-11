@@ -2,6 +2,13 @@
 export const aiTools = [
   {
     name: 'Claude Code',
+    certification: {
+      url: 'https://verify.skilljar.com/c/wonqxqouoy5b',
+      label: {
+        en: 'Certified Practitioner',
+        es: 'Certificación Oficial'
+      }
+    },
     description: {
       en: 'Component generation, library scaffolding, full feature flows.',
       es: 'Generación de componentes, scaffolding de librerías y flujos de features completos.'
