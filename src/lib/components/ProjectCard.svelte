@@ -65,14 +65,18 @@
         {project.caseLabel?.[app.lang] ?? (app.lang === 'es' ? 'Ver caso' : 'View case')}
       </span>
     </a>
-  {:else}
-    <div class="card-thumb" aria-hidden="true">
-      <span class="thumb-initial">{project.title.charAt(0)}</span>
-    </div>
   {/if}
 
   <h3 class="card-title">{project.title}</h3>
   <p class="card-desc">{project.description[app.lang]}</p>
+
+  {#if project.highlights}
+    <ul class="card-highlights">
+      {#each project.highlights[app.lang] as h}
+        <li>{h}</li>
+      {/each}
+    </ul>
+  {/if}
 
   {#if project.note}
     <p class="card-note">🔒 {project.note[app.lang]}</p>
@@ -232,6 +236,31 @@
     color: var(--muted);
     font-size: 0.92rem;
     line-height: 1.55;
+  }
+  .card-highlights {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    color: var(--muted);
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+  .card-highlights li {
+    position: relative;
+    padding-left: 1rem;
+  }
+  .card-highlights li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.6em;
+    width: 0.38rem;
+    height: 0.38rem;
+    border-radius: 50%;
+    background: var(--card-accent);
   }
   .card-note {
     font-family: var(--font-mono);

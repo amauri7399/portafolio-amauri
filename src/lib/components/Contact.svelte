@@ -6,7 +6,7 @@
   const channels = [
     { icon: 'mail', label: 'Email', value: 'amauri7399@gmail.com', href: 'mailto:amauri7399@gmail.com' },
     { icon: 'whatsapp', label: 'WhatsApp', value: '+52 222 0806340', href: 'https://wa.me/522220806340' },
-    { icon: 'linkedin', label: 'LinkedIn', value: 'Amauri Rodriguez Santos', href: 'https://www.linkedin.com/in/amauri-rodriguez-santos' },
+    { icon: 'linkedin', label: 'LinkedIn', value: 'Amauri Rodriguez Santos', href: 'https://www.linkedin.com/in/amauri-rodriguez-ux-frontend/' },
     { icon: 'behance', label: 'Behance', value: 'amauri73997d1d', href: 'https://www.behance.net/amauri73997d1d' }
   ];
 

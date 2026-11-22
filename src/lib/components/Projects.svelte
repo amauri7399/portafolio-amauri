@@ -3,6 +3,7 @@
   import { reveal } from '../actions.js';
   import ProjectCard from './ProjectCard.svelte';
   import Icon from './Icon.svelte';
+  import SystemGraph from './SystemGraph.svelte';
   import { app } from '../store.svelte.js';
 </script>
 
@@ -20,6 +21,10 @@
           <ProjectCard {project} />
         </div>
       {/each}
+    </div>
+
+    <div class="reveal" use:reveal>
+      <SystemGraph />
     </div>
   </div>
 </section>
